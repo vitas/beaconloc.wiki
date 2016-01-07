@@ -5,6 +5,7 @@
 ###Scanning Beacons
 - Go to scan menu and push scan button to locate beacon(s)
 - You can store detected beacons in a managed list: via popup menu with long click or just with one click on detected beacon. 
+- Radar menu allows you to scan beacons with radar view
 
 ###Manage Beacons
 - Go to manage list
