@@ -14,6 +14,7 @@
 - For quick Enabling/disabling of action - click on small action icon or press enable/disable link
 - Action could be edited with click on action item
 
+PS. background scan and action triggering only work when the app in the background (UI is not open).
 ###Edit Action
 - **info tab**: here you can enable/disable the action and provide unique name of the action
 - **event tab**: select type of event you are interesting in
