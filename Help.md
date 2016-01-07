@@ -1,0 +1,21 @@
+#Help
+
+##How to use the application
+
+###Scanning Beacons
+-Go to scan menu and push scan button to locate beacon(s)
+-You can store detected beacons in a managed list: via popup menu with long click or just with one click on detected beacon. 
+
+###Manage Beacons
+-Go to manage list
+-Here you can define actions for your beacons: via popup menu with long click or just click on "ACTION" link
+-Delete action by clicking on trash icon
+-For quick Enabling/disabling of action - click on small action icon or press enable/disable link
+-Action could be edited with click on action item
+
+###Edit Action
+- info tab: here you can enable/disable the action and provide unique name of the action
+- event tab: select type of event you are interesting in
+- action tab: select action type and option parameter for the action (for example "Open url", parameter would be url)
+- notification tab: for each action you can create alarm notification with message, ringtone and vibration
+
