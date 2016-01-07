@@ -14,8 +14,8 @@
 - Action could be edited with click on action item
 
 ###Edit Action
-- info tab: here you can enable/disable the action and provide unique name of the action
-- event tab: select type of event you are interesting in
-- action tab: select action type and option parameter for the action (for example "Open url", parameter would be url)
-- notification tab: for each action you can create alarm notification with message, ringtone and vibration
+- **info tab**: here you can enable/disable the action and provide unique name of the action
+- **event tab**: select type of event you are interesting in
+- **action tab**: select action type and option parameter for the action (for example "Open url", parameter would be url)
+- **notification tab**: for each action you can create alarm notification with message, ringtone and vibration
 
