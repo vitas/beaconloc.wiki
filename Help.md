@@ -17,7 +17,7 @@
 ###Edit Action
 - **info tab**: here you can enable/disable the action and provide unique name of the action
 - **event tab**: select type of event you are interesting in
-- **action tab**: select action type and option parameter for the action (for example "Open url", parameter would be url)
+- **action tab**: select action type and option parameter for the action (for example "Open url", parameter would be url, for Tasker action, param is Task's name). You can test your action by pressing "Execute" button to be sure it will works on beacon detection.
 - **notification tab**: for each action you can create alarm notification with message, ringtone and vibration
 
 ####PS. background scan and action triggering only work when the app in the background (UI is not open).
